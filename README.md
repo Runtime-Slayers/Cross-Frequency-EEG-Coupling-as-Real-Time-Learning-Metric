@@ -1,5 +1,23 @@
 # BREAKTHROUGH 08: Cross-Frequency Brain Coupling as Learning Quality Metric
 
+<!-- STANDARDS_BADGES_START -->
+[![CI](https://github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric)
+[![fair-software.eu (2/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8B%20%20%E2%97%8B%20%20%E2%97%8F%20%20%E2%97%8B-orange)](https://fair-software.eu)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric)](https://api.reuse.software/info/github.com/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric)
+[![codecov](https://codecov.io/gh/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric/graph/badge.svg)](https://codecov.io/gh/Runtime-Slayers/Cross-Frequency-EEG-Coupling-as-Real-Time-Learning-Metric)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+<!-- ZENODO_DOI_BADGE -->
+<!-- SWHID_BADGE -->
+<!-- RRID_BADGE -->
+<!-- BIOTOOLS_BADGE -->
+<!-- OSF_BADGE -->
+<!-- OPENSSF_BEST_PRACTICES_BADGE -->
+<!-- READTHEDOCS_BADGE -->
+<!-- PREPRINT_OR_JOSS_BADGE -->
+<!-- STANDARDS_BADGES_END -->
+
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![Eeg](https://img.shields.io/badge/Domain-Eeg-blue) ![Learning](https://img.shields.io/badge/Domain-Learning-blue)
 
